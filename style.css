@@ -1,0 +1,39 @@
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    margin: 0px 144px;
+    /*margin-left:144px*/
+    align-items: center;
+    background-color: #ed1c1c;
+}
+.menu-items{
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+    padding: 0px 20px;
+}
+.brandName{
+    font-style: 24px;
+    line-height: 36px;
+    letter-spacing: -0.24px;
+    color: #08526d;
+    font-weight: bold;
+}
+.bottonDiv{
+    display: flex;
+    gap:20px;
+}
+.buttonDiv button{
+    background-color: #FF5733;
+    border-radius: 6px;
+    width: 108.47;
+    height: 44;
+    color: #1c7e8b;
+    opacity: 100%;
+    border: 1px solid;
+    border-color: #FF5733;
+}
+.buttonDiv a{
+    color: black;
+    text-decoration: none;
+}
